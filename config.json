@@ -1,0 +1,8 @@
+{
+    "wikipedia_api": "https://en.wikipedia.org/w/api.php",
+    "categories": ["Zambia"],
+    "facebook_token": "EAAc87Ge4whkBPdg2Og4CxcslT84WdSSQZBVqOKtNTjye8ZAE0AuNRhClNf91PK9UMYRyQnfZCVaJpJLdS1cKIDPHSReYdiJ2FRlyVYZCM1ZCt8V7ZCS7gjCFNsoiHS4ZBa9hZB8Ww5nMOl4kLorYOwtr4eIRuWk2Co5R3ARKsvqf3jzqFGwXvPOSSw0ZAnYfl5PElQ1Sx",
+    "facebook_page_id": "830356840152735",
+    "hashtags": ["#Zambia"],
+    "post_interval": 3600
+}
